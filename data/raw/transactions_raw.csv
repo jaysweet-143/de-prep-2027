@@ -1,0 +1,9 @@
+txn_id,user_id,txn_date,amount,currency,category,merchant
+1001,u_01,2026-12-01 08:30:00,45.50,GHS,Food,Papaye Fast Food
+1002,u_01,01/12/2026,120.00,GHS,Transport,Bolt Ride
+1002,u_01,01/12/2026,120.00,GHS,Transport,Bolt Ride
+1003,u_02,2026-12-02,,GHS,Utilities,ECG Prepaid
+1004,u_01,2026-12-02 14:15:00,15.00,USD,Subscriptions,Netflix
+1005,u_03,2026/12/03,-25.00,GHS,,Unknown Vendor
+1006,u_02,2026-12-03 19:45:00,300.00,ghs,Groceries,Melcom
+1007,u_04,NULL,85.00,GHS,Food,KFC Accra
