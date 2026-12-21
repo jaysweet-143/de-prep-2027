@@ -1,0 +1,17 @@
+txn_id,user_id,txn_date,amount,currency,category,merchant
+2001,u_01,2026-12-08 09:15:00,35.00,GHS,Food,Waakye Joint
+2002,u_02,2026-12-08 12:00:00,150.00,GHS,Transport,Uber Accra
+2003,u_03,2026-11-28 18:40:00,200.00,GHS,Utilities,GWCL Water
+2004,u_01,08/12/2026,12.50,USD,Subscriptions,Spotify
+2005,u_04,2026-12-09 07:30:00,,GHS,Food,Kelewele Stand
+2006,u_02,2026-12-09 14:20:00,80.00,ghs,Food,KFC Osu
+2006,u_02,2026-12-09 14:20:00,80.00,ghs,Food,KFC Osu
+2007,u_05,2026/12/10,-40.00,GHS,Shopping,Makola Market
+2008,u_03,2026-12-10 16:05:00,500.00,GHS,,Accra Mall
+2009,u_01,2026-11-30 22:10:00,60.00,GHS,Transport,Bolt Ride
+2010,u_04,NULL,95.00,USD,Education,Coursera
+2011,u_02,2026-12-11 10:00:00,25.00, GHS ,Food,Starbites
+2012,u_05,2026-12-11 13:45:00,110.00,GHS,Utilities,MTN Data
+2012,u_05,2026-12-11 13:45:00,110.00,GHS,Utilities,MTN Data
+2013,u_06,2026-12-12 08:00:00,0.00,GHS,Other,Test Txn
+2014,u_03,2026-12-12 19:30:00,75.00,EUR,Subscriptions,Cloud Storage

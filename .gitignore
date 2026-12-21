@@ -1,0 +1,5 @@
+# Ignore secret files
+*.env
+# Igmore processed outputs and temp files 
+data/processed/*.csv
+*.tmp
