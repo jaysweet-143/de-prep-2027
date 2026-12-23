@@ -1,0 +1,14 @@
+txn_id,user_id,txn_date,amount,currency,channel,merchant
+3001,u_01,2026-12-15 08:10:00,40.00,GHS,MTN_MoMo,Hall Dues
+3002,u_02,2026-12-15 12:30:00,25.50,GHS,Cash,Campus Waakye
+3003,u_01,2026-11-25 19:00:00,180.00,GHS,MTN_MoMo,ECG Prepaid
+3004,u_03,15/12/2026,15.00,GHS,Telecel_Cash,Data Bundle
+3004,u_03,15/12/2026,15.00,GHS,Telecel_Cash,Data Bundle
+3005,u_02,2026-12-16 09:45:00,,GHS,MTN_MoMo,Bolt Ride
+3006,u_04,2026-12-16 14:00:00,-50.00,GHS,Cash,Bookshop Refund
+3007,u_01,2026-12-17 11:20:00,10.00,USD,Card,GitHub Copilot
+3008,u_05,2026-12-17 16:00:00,0.00,GHS,TEST,QA Sandbox
+3009,u_02,NULL,65.00,ghs,MTN_MoMo,Melcom
+3010,u_03,2026-12-18 10:15:00,30.00, GHS ,Telecel_Cash,Airtime
+3011,u_04,2026-10-30 21:05:00,120.00,GHS,MTN_MoMo,Hostel Fee
+3012,u_05,2026-12-19 13:50:00,55.00,GHS,TEST,Dummy Merchant
