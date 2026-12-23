@@ -1,0 +1,11 @@
+txn_id,user_id,txn_date,amount,currency,channel,merchant
+4001,u_01,2026-12-23 07:45:00,18.00,GHS,MTN_MoMo,Koko & Koose
+4002,u_02,2026-12-23 10:15:00,250.00,GHS,Telecel_Cash,Hostel Rent Topup
+4003,u_03,2026-11-29 20:00:00,90.00,GHS,MTN_MoMo,ECG Prepaid
+4004,u_01,23/12/2026,12.00,USD,Card,Notion Pro
+4004,u_01,23/12/2026,12.00,USD,Card,Notion Pro
+4005,u_04,2026-12-23 13:20:00,,GHS,Cash,Madina Market
+4006,u_02,2026-12-23 15:05:00,-30.00,GHS,MTN_MoMo,Bolt Refund
+4007,u_05,2026-12-23 16:40:00,45.00,ghs,Cash,Gob3 Joint
+4008,u_03,NULL,70.00, GHS ,Telecel_Cash,Pharmacy
+4009,u_06,2026-12-23 18:00:00,0.00,GHS,TEST,Staging Check
